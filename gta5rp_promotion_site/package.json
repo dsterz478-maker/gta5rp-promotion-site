@@ -1,0 +1,8 @@
+{
+  "name": "gta5rp-family-promotion-form",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Форма заявок на повышение с отправкой в Discord",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "dotenv": "^16.4.5", "express": "^4.21.2" }
+}

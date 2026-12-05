@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131b">
+  <title>Заявка на повышение — Семья</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="glow glow-one"></div><div class="glow glow-two"></div>
+  <main class="shell">
+    <header class="top">
+      <div class="logo">FAMILY<span>RP</span></div>
+      <div class="status"><i></i> СИСТЕМА ЗАЯВОК</div>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">FAMILY MANAGEMENT • LOS SANTOS</p>
+      <h1>АНКЕТА НА ПОВЫШЕНИЕ</h1>
+      
+    </section>
+
+    <section class="panel">
+      <div class="panel-heading">
+        <div><p class="eyebrow">FORM 01 / PROMOTION</p><h2>Данные участника</h2></div>
+        <span class="required">* ОБЯЗАТЕЛЬНО</span>
+      </div>
+      <form id="application">
+        <section class="question-block">
+          <label class="prompt" for="discord">Как правильно заполнять ник в дискорде</label>
+          <input id="discord" name="discord" maxlength="60" placeholder="[текст] Сам_Знаеш [ ]" required>
+        </section>
+
+        <fieldset class="question">
+          <legend>2. Можно ли рекламировать в канале семьи?</legend>
+          <label class="choice"><input type="radio" name="q2" value="Да, конечно" required><span>1. Да, конечно</span></label>
+          <label class="choice"><input type="radio" name="q2" value="Нет"><span>2. Нет</span></label>
+          <label class="choice"><input type="radio" name="q2" value="Не знаю"><span>3. Не знаю</span></label>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>3. Сколько максимум можно получить выговоров?</legend>
+          <label class="choice"><input type="radio" name="q3" value="Один" required><span>1. Один</span></label>
+          <label class="choice"><input type="radio" name="q3" value="Десять"><span>2. Десять</span></label>
+          <label class="choice"><input type="radio" name="q3" value="Сто"><span>3. Сто</span></label>
+          <label class="choice"><input type="radio" name="q3" value="Три"><span>4. Три</span></label>
+        </fieldset>
+
+        <fieldset class="question">
+          <legend>4. Можно ли обозвать кого-то, если он младше тебя либо из другой страны?</legend>
+          <label class="choice"><input type="radio" name="q4" value="Нужно" required><span>1. Нужно</span></label>
+          <label class="choice"><input type="radio" name="q4" value="Всегда так делаю"><span>2. Всегда так делаю</span></label>
+          <label class="choice"><input type="radio" name="q4" value="Нет"><span>3. Нет</span></label>
+          <label class="choice"><input type="radio" name="q4" value="Не знаю"><span>4. Не знаю</span></label>
+        </fieldset>
+
+        <button type="submit" id="submit">ОТПРАВИТЬ</button>
+        <p id="message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+    <footer>FAMILY RP <span>•</span> PROMOTION DEPARTMENT</footer>
+  </main>
+  <script src="/script.js"></script>
+</body>
+</html>
